@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Фотоальбом · MLA ATELIER</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="album.js"></script>
+</head>
+<body>
+  <header class="album-header">
+    <a class="brand" href="index.html" aria-label="MLA Atelier — главная">MLA<span>ATELIER</span></a>
+    <a class="header-link" href="index.html">На главную</a>
+  </header>
+  <main class="wrap album-page">
+    <h1>Фотоальбом MLA</h1>
+    <p role="status" id="status">Загружаем фотографии…</p>
+    <button class="text-link" type="button" id="retry" hidden>Загрузить ещё раз</button>
+    <noscript>Для показа актуального альбома включите JavaScript в браузере.</noscript>
+    <div id="photos" class="album-grid"></div>
+  </main>
+</body>
+</html>
