@@ -11,9 +11,9 @@
 </head>
 <body>
 <header><a class="brand" href="#home" aria-label="MLA Atelier — главная">MLA<span>ATELIER</span></a>
-<nav id="primary-menu" aria-label="Основное меню"><a href="#about">О бренде</a><a href="#collection">Коллекции и образы</a><a href="album.html">Альбом</a><a href="#process">Как мы работаем</a><a href="https://mla-atelier-kazan.tatarynmamba.chatgpt.site/fitting">Примерочная</a><a class="mobile-account" href="https://mla-atelier-kazan.tatarynmamba.chatgpt.site/account">Личный кабинет</a>
-</nav><a class="header-link" href="https://mla-atelier-kazan.tatarynmamba.chatgpt.site/account">Личный кабинет</a>
 <button type="button" class="menu" aria-controls="primary-menu" aria-label="Открыть меню" aria-expanded="false">☰</button>
+<nav id="primary-menu" aria-label="Основное меню"><a href="#about">О бренде</a><a href="#collection">Коллекции и образы</a><a href="album.html">Альбом</a><a href="#process">Как мы работаем</a><a href="https://mla-atelier-kazan.tatarynmamba.chatgpt.site/fitting#mode=photo">Примерочная</a><a class="mobile-account" href="https://mla-atelier-kazan.tatarynmamba.chatgpt.site/account">Личный кабинет</a>
+</nav><a class="header-link" href="https://mla-atelier-kazan.tatarynmamba.chatgpt.site/account">Личный кабинет</a>
 </header>
 <main>
 <section class="hero" id="home"><img src="assets/atelier.jpg" alt="Светлая швейная мастерская с тканями, эскизами и манекеном" fetchpriority="high">
@@ -57,7 +57,7 @@
 <p class="eyebrow">ПРИМЕРОЧНАЯ MLA</p>
 <h2>От эскиза<br><em>к примерке.</em></h2></div>
 <div>
-<p>Выберите эскиз футболки, свитера, худи, майки или рубашки в размере S или XL. Для футболки доступны четыре фасона. Примерьте одежду на своём фото или на манекене.</p><a class="button dark" href="https://mla-atelier-kazan.tatarynmamba.chatgpt.site/fitting">Открыть примерочную</a>
+<p>Выберите эскиз футболки, свитера, худи, майки или рубашки в размере S или XL. Для футболки доступны четыре фасона. Примерьте одежду на своём фото или на манекене.</p><a class="button dark" href="https://mla-atelier-kazan.tatarynmamba.chatgpt.site/fitting#mode=photo">Открыть примерочную</a>
 <p class="fitting-hint">Готовую примерку на фото можно скачать.</p></div>
 </section>
 <section class="process" id="process">
@@ -83,8 +83,8 @@
 <p class="eyebrow">ВАША ИСТОРИЯ</p>
 <h2>Какая вещь<br><em>нужна именно вам?</em></h2>
 <p>Расскажите о вещи или образе, который хотите создать.<br>С ваших пожеланий начинается разговор.</p>
-<p class="notice" id="contact-info">Контакты ателье скоро появятся здесь.<br>Пока можно составить и скопировать текст пожелания. Форма не отправляет заявку.</p></div>
-<form id="brief">
+<p class="notice" id="contact-info">Оставьте пожелание через форму. Ателье ответит по контакту, который вы укажете.</p></div>
+<div class="request-forms"><form id="brief">
 <label for="name">Как к вам обращаться</label><input id="name" maxlength="80" placeholder="Ваше имя" autocomplete="given-name">
 <label for="garment-type">Какую вещь вы представляете</label><input id="garment-type" maxlength="100" placeholder="Например, платье, рубашка или футболка">
 <div class="form-row">
@@ -95,12 +95,18 @@
 <label for="idea">Расскажите о вашей идее</label>
 <textarea id="idea" rows="3" maxlength="1500" placeholder="Размер, ткань, детали — всё, что для вас важно"></textarea>
 <button class="button dark" type="submit">Составить пожелание</button>
-<div id="result" hidden>
-<label for="summary">Ваш текст для будущего обращения</label>
+</form>
+<form id="result" hidden>
+<label for="summary">Ваше пожелание</label>
 <textarea id="summary" rows="7" readonly></textarea>
 <button id="copy" type="button" class="text-link">Скопировать текст</button>
-<p id="status" aria-live="polite"></p></div>
-</form></section>
+<p id="copy-status" role="status"></p>
+<label for="reply-contact">Как с вами связаться</label>
+<input id="reply-contact" type="text" maxlength="160" placeholder="Почта, телефон или @username в Telegram" required aria-describedby="send-note">
+<p class="notice" id="send-note">Ваше пожелание и контакт получит администратор MLA ATELIER.</p>
+<button id="send" class="button dark" type="submit">Отправить в ателье</button>
+<p id="status" role="status"></p>
+</form></div></section>
 </main>
 <footer class="wrap"><a class="brand" href="#home">MLA<span>ATELIER</span></a>
 <p>С заботой о вас. С любовью к деталям.</p><span>Казань · © <span id="year">2026</span> MLA ATELIER</span>

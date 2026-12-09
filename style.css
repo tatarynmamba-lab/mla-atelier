@@ -83,3 +83,20 @@ body{font-size:16px}.eyebrow,.small-label{font-size:14px;letter-spacing:1.7px}.i
 [hidden] {
   display: none !important;
 }
+
+#hero-title, #hero-intro, #contact-info {
+  white-space: pre-line;
+  overflow-wrap: anywhere;
+}
+#copy-status, #status {
+  min-height: 1.5em;
+  margin: .4rem 0 1rem;
+  font-size: .9rem;
+}
+#send-note {
+  margin: -.6rem 0 1.15rem;
+}
+#send:disabled {
+  opacity: .7;
+  cursor: default;
+}
