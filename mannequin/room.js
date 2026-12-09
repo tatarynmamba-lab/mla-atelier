@@ -18,8 +18,10 @@
   applySelection({garment: params.get('garment'), cut: params.get('cut'), size: params.get('size'),
     back: params.has('view') ? params.get('view') === 'back' : undefined});
 
+  const photoLink = document.querySelector('#photo-link');
   function draw() {
     const {garment, cut, size, back} = state;
+    photoLink.hash = new URLSearchParams({mode: 'photo', garment, cut, size});
     const config = {cut, size, body: 'straight', print: 'plain', color: FITTING_SKETCHES.tee.color,
       silhouette: garment === 'tee' && cut === 'elbow' ? 'tapered' : 'straight'};
     document.querySelector('#preview').replaceChildren(Mannequin({config, sketch: garment, back}));
