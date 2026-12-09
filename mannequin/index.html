@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Примерьте эскизы MLA ATELIER на манекене, выберите размер и посмотрите посадку спереди и со спины.">
+  <title>Примерочная на манекене · MLA ATELIER</title>
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="room.css">
+  <script defer src="illustration.js"></script>
+  <script defer src="room.js"></script>
+</head>
+<body class="fitting">
+  <header class="fit-header">
+    <a class="brand" href="../index.html" aria-label="MLA ATELIER — главная">MLA<span>ATELIER</span></a>
+    <a href="../index.html" class="header-link">На главную</a>
+  </header>
+  <main class="fit-main">
+    <h1>Примерочная <em>MLA.</em></h1>
+    <div class="fit-segment fit-mode-switch" aria-label="Способ примерки" role="group">
+      <a href="https://mla-atelier-kazan.tatarynmamba.chatgpt.site/fitting">На моём фото</a>
+      <span aria-current="page">На манекене</span>
+    </div>
+    <noscript><p>Для смены размера и ракурса включите JavaScript в браузере.</p></noscript>
+    <div class="fit-workbench">
+      <section class="fit-settings" aria-label="Настройки примерки">
+        <fieldset><legend>Эскиз</legend><div class="fit-sketches" id="garments"></div></fieldset>
+        <fieldset id="cut-selector"><legend>Фасон</legend><div class="cut-options" id="cuts"></div></fieldset>
+        <fieldset><legend>Размер</legend><div class="fit-segment fit-sizes" id="sizes"></div></fieldset>
+      </section>
+      <section class="fit-stage mannequin-stage" aria-label="Манекен">
+        <div class="mannequin-preview" id="preview"></div>
+        <p class="stage-note" aria-live="polite" id="caption"></p>
+        <div class="fit-segment fit-views" role="group" aria-label="Ракурс манекена" id="views"></div>
+      </section>
+    </div>
+  </main>
+</body>
+</html>
